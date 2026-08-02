@@ -168,11 +168,11 @@
 
 # 📫 Connect with Me
 
-📧 **Email:** csenh@gmail.com
+📧 **Email:** ymohammedarief@gmail.com
 
 💻 **GitHub:** https://github.com/Arief-177043
 
-💼 **LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN
+💼 **LinkedIn:** https://www.linkedin.com/in/ymdarief/
 
 ---
 
