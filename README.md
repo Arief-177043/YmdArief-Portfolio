@@ -1,30 +1,81 @@
 <div align="center">
 
-# Hi 👋, I'm Mohammed Arief
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=220&section=header&text=MOHAMMED%20ARIEF&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20|%20Backend%20Developer%20|%20AI%20Enthusiast&descAlignY=58"/>
 
-### Software Engineer • Backend Developer • AI Enthusiast
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Backend+Developer;AI+Enthusiast;Java+%7C+Spring+Boot+%7C+Python;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Engineer;Backend+Developer;AI+Enthusiast;Java+Spring+Boot+Developer;FastAPI+Developer;Always+Learning+New+Technologies" />
 
 <p>
-<a href="mailto:csenh@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Arief-177043"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+
+<a href="mailto:ymohammedarief@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Arief-177043">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ymdarief/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=Arief-177043&style=for-the-badge&color=blue"/>
 
 </div>
 
 ---
 
-# 🚀 About Me
+# 👨‍💻 About Me
 
-💻 Computer Science undergraduate passionate about building scalable software and AI-powered applications.
+```java
+class MohammedArief {
 
-- 🔭 Building scalable backend applications
-- 🌱 Learning System Design & Cloud Architecture
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- 💡 Interested in Software Engineering, Backend Development, and Cloud Technologies
-- ⚡ Strong foundation in Data Structures & Algorithms
+    String role = "Software Engineer";
+
+    String[] languages = {
+        "Java",
+        "Python",
+        "C++",
+        "JavaScript",
+        "SQL"
+    };
+
+    String[] backend = {
+        "Spring Boot",
+        "FastAPI",
+        "REST APIs",
+        "Microservices"
+    };
+
+    String[] cloud = {
+        "AWS",
+        "Docker",
+        "Git",
+        "Linux"
+    };
+
+    String interest =
+        "Building scalable backend systems and AI-powered applications.";
+
+}
+```
+
+---
+
+# ⚡ Quick Facts
+
+🎓 B.Tech CSE @ KL University
+
+💼 Software Engineering Intern (Project Lead) — Infosys Springboard
+
+🏆 AWS Cloud Practitioner
+
+🤖 Azure AI Engineer Associate
+
+🌱 Learning System Design & Cloud Architecture
+
+🚀 Passionate about Backend Development & AI
 
 ---
 
@@ -32,136 +83,129 @@
 
 ### Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript,mysql"/>
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript,typescript"/>
+
 </p>
 
 ### Backend
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,postgres,mongodb"/>
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi,postgres,mysql,mongodb"/>
+
 </p>
 
 ### Frontend
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,html,css,vite"/>
+
 </p>
 
 ### Cloud & DevOps
 
-<p>
+<p align="center">
+
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux"/>
+
 </p>
 
-### AI / ML
+### AI
 
-- TensorFlow
-- PyTorch
-- OpenCV
-- YOLOv8
-- FastAPI
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+
+</p>
+
+OpenCV • YOLOv8 • LangChain
 
 ---
 
 # 💼 Experience
 
-## Software Engineering Intern (Project Lead)
+### 💻 Software Engineering Intern (Project Lead)
 
 **Infosys Springboard**
 
-- Led a team of 6 interns
-- Developed AI-powered assistive mobility solution
-- Built scalable REST APIs using FastAPI
-- Improved backend performance by 30%
-- Built computer vision models using YOLOv8 & OpenCV
+📅 Jul 2025 — Oct 2025
+
+- 🚀 Led a team of 6 interns
+- ⚡ Built scalable FastAPI backend
+- 🤖 Developed AI-powered assistive mobility system
+- 📈 Improved API response time by 30%
+- 👁 Built YOLOv8 obstacle detection pipeline
 
 ---
 
 # 🚀 Featured Projects
 
-## 📊 Real-Time Data Monitoring & Alert System
-
-**Python • FastAPI • PostgreSQL • Prometheus • Grafana • Docker**
-
-✔ Real-time monitoring
-
-✔ REST APIs
-
-✔ Dockerized deployment
-
-✔ Performance optimization
+| Project | Tech Stack |
+|---------|------------|
+| 📊 Real-Time Data Monitoring & Alert System | Python • FastAPI • PostgreSQL • Docker • Grafana |
+| 🛒 Full Stack E-Commerce Platform | Java • Spring Boot • React • PostgreSQL |
+| 🤖 AI Assistive Mobility System | YOLOv8 • OpenCV • TensorFlow |
+| 📢 Notification Management System | Node.js • Express • PostgreSQL |
 
 ---
 
-## 🛒 Full-Stack E-Commerce Platform
+# 🏆 Certifications
 
-**Java • Spring Boot • React • PostgreSQL**
+🏅 AWS Certified Cloud Practitioner
 
-✔ JWT Authentication
-
-✔ RBAC
-
-✔ Product Management
-
-✔ Order Management
+🏅 Microsoft Azure AI Engineer Associate
 
 ---
 
-## 🤖 AI Assistive Mobility System
+# 🥇 Achievements
 
-**Python • YOLOv8 • OpenCV • TensorFlow**
+🏆 Top 3 — Algo University Bootcamp
 
-✔ Object Detection
+🚀 Contributor — Scaler Meta Hackathon
 
-✔ Audio Navigation
-
-✔ AI-powered obstacle detection
+👨‍💻 Project Lead — Infosys Springboard
 
 ---
 
-# 📜 Certifications
-
-🏅 AWS Certified Cloud Practitioner (CLF-C02)
-
-🏅 Microsoft Certified: Azure AI Engineer Associate (AI-102)
-
----
-
-# 🏆 Achievements
-
-🥇 Top 3 among 1000+ participants in Algo University Bootcamp
-
-🚀 Contributor at Scaler Meta Hackathon
-
-👨‍💻 Project Lead at Infosys Springboard Internship
-
----
-
-# 📊 Contribution Graph
+# 📈 Contribution Graph
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arief-177043&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arief-177043&theme=tokyo-night&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📫 Connect with Me
+# 📬 Connect With Me
 
-📧 **Email:** ymohammedarief@gmail.com
+<p align="center">
 
-💻 **GitHub:** https://github.com/Arief-177043
+<a href="mailto:ymohammedarief@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+</a>
 
-💼 **LinkedIn:** https://www.linkedin.com/in/ymdarief/
+<a href="https://github.com/Arief-177043">
+<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ymdarief/">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</p>
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my profile
 
-*"Code. Learn. Build. Repeat."*
+*"Building scalable software that solves real-world problems."*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=120&section=footer"/>
